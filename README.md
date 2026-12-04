@@ -79,13 +79,15 @@ A browser-based tool that imports decision histories from supported chat, email,
 
 ### 👻 [SÉANCE](https://github.com/ShoryaPratapSinghChandrawat/seance)
 
-A digital-archaeology project exploring how to inspect and preserve legacy Flash (SWF) experiences in the browser using Ruffle.
+A browser-based digital-archaeology and preservation lab for legacy Flash (SWF) artifacts. It combines deterministic SWF analysis, an optional server-side Ghost Agent, self-hosted Ruffle runtime measurement, and a downloadable Preservation Passport.
 
-**Stack:** React · Vite · TypeScript · Ruffle
+**Stack:** React · Vite · TypeScript · Node.js · Ruffle
 
-**Status:** Foundation phase / in development. The repository currently documents the intended SWF and Ruffle scope; analysis, runtime, diagnosis, and Preservation Passport features are not implemented yet.
+**Status:** v1 feature-complete and deployed on Railway. The repository documents 62 automated tests, CI type-check/build verification, and a production-build browser walkthrough that reaches a genuine **RESURRECTED** result. The Ghost Agent is optional; without an API key it uses a clearly labelled deterministic heuristic.
 
-[Repository](https://github.com/ShoryaPratapSinghChandrawat/seance)
+**Limitations:** SWF + Ruffle only; compatibility with arbitrary SWFs is not guaranteed, and the runtime isolation is layered browser protection rather than a formal sandbox.
+
+[Live app](https://seance-production.up.railway.app) · [Repository](https://github.com/ShoryaPratapSinghChandrawat/seance) · [Demo video](https://github.com/ShoryaPratapSinghChandrawat/seance/blob/main/docs/media/seance-demo.mp4) · [Verification](https://github.com/ShoryaPratapSinghChandrawat/seance/blob/main/docs/VERIFICATION.md)
 
 ### 🎧 [AudioGuard](https://github.com/ShoryaPratapSinghChandrawat/audioguard-deepfake-audio-detection)
 
@@ -142,7 +144,7 @@ These tools are tied to the projects above; they are not claims of professional 
 ## Currently building
 
 - **NeuroRoute:** complete the live-provider account/readiness audit, resolve model-tier configuration caveats, and run the protected held-out evaluation when live prerequisites are satisfied.
-- **SÉANCE:** implement and test a browser-based SWF/Ruffle prototype against a representative set of sample files; then document compatibility and preservation results.
+- **SÉANCE:** expand the SWF/Ruffle compatibility matrix, broaden parser/runtime tests, and continue documenting measured preservation outcomes.
 - **AudioGuard:** reproduce and audit the published robustness metrics, clarify subset-level failure cases, and complete the demo evidence.
 
 ---
